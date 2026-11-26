@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.herramientasindustriales.ventashi",
+      "sha256_cert_fingerprints": [
+        "3B:96:F3:F1:A8:01:68:0D:88:6D:63:38:90:42:63:2E:0C:7B:20:BA:70:82:56:1C:A4:68:88:62:4C:4C:89:E8"
+      ]
+    }
+  }
+]
